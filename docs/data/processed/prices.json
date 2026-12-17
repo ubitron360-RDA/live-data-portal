@@ -1482,14 +1482,10 @@
       "name": "Europe Natural Gas (TTF proxy)",
       "unit": "USD/MMBtu",
       "frequency": "monthly",
-      "latest_value": 28.626,
-      "latest_date": "2026-10-01",
-      "change_pct": 12.29,
+      "latest_value": 28.425,
+      "latest_date": "2026-11-01",
+      "change_pct": -0.7,
       "history": [
-        {
-          "date": "2016-11-01",
-          "value": 4.54
-        },
         {
           "date": "2016-12-01",
           "value": 5.16
@@ -1965,6 +1961,10 @@
         {
           "date": "2026-10-01",
           "value": 28.626
+        },
+        {
+          "date": "2026-11-01",
+          "value": 28.425
         }
       ]
     },
