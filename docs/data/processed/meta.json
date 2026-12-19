@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T21:30:44.350666+00:00",
+  "generated_at": "2026-12-19T03:37:20.312242+00:00",
   "sources": {
     "fred": {
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "available": true
     },
     "eia": {
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "available": true
     },
     "jodi": {
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "available": true
     },
     "comtrade": {
