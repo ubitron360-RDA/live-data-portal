@@ -1088,13 +1088,13 @@
       "country": "CA",
       "period": "2025-07",
       "flow": "TOTEXPSB",
-      "value": 4577.6693
+      "value": 4795.3551
     },
     {
       "country": "CA",
       "period": "2025-07",
       "flow": "TOTIMPSB",
-      "value": 804.5887
+      "value": 940.769
     },
     {
       "country": "CA",
@@ -2420,7 +2420,7 @@
       "country": "EE",
       "period": "2025-10",
       "flow": "TOTEXPSB",
-      "value": 35.9516
+      "value": 19.4139
     },
     {
       "country": "EE",
