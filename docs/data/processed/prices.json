@@ -1974,14 +1974,10 @@
       "name": "US Regular Gasoline (retail, avg)",
       "unit": "USD/gallon",
       "frequency": "weekly",
-      "latest_value": 3.393,
-      "latest_date": "2026-12-14",
-      "change_pct": -2.05,
+      "latest_value": 3.324,
+      "latest_date": "2026-12-21",
+      "change_pct": -2.03,
       "history": [
-        {
-          "date": "2024-09-02",
-          "value": 3.289
-        },
         {
           "date": "2024-09-09",
           "value": 3.236
@@ -2457,6 +2453,10 @@
         {
           "date": "2026-12-14",
           "value": 3.393
+        },
+        {
+          "date": "2026-12-21",
+          "value": 3.324
         }
       ]
     },
@@ -2466,14 +2466,10 @@
       "name": "US Diesel (retail, avg)",
       "unit": "USD/gallon",
       "frequency": "weekly",
-      "latest_value": 5.015,
-      "latest_date": "2026-12-14",
-      "change_pct": -5.13,
+      "latest_value": 4.786,
+      "latest_date": "2026-12-21",
+      "change_pct": -4.57,
       "history": [
-        {
-          "date": "2024-09-02",
-          "value": 3.625
-        },
         {
           "date": "2024-09-09",
           "value": 3.555
@@ -2949,6 +2945,10 @@
         {
           "date": "2026-12-14",
           "value": 5.015
+        },
+        {
+          "date": "2026-12-21",
+          "value": 4.786
         }
       ]
     }
