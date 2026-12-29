@@ -5,6 +5,10 @@
     "frequency": "weekly",
     "observations": [
       {
+        "date": "2026-12-28",
+        "value": 3.318
+      },
+      {
         "date": "2026-12-21",
         "value": 3.324
       },
@@ -7575,6 +7579,10 @@
     "unit": "USD/gallon",
     "frequency": "weekly",
     "observations": [
+      {
+        "date": "2026-12-28",
+        "value": 4.708
+      },
       {
         "date": "2026-12-21",
         "value": 4.786
