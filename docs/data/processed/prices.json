@@ -6,26 +6,10 @@
       "name": "WTI Crude Oil",
       "unit": "USD/barrel",
       "frequency": "daily",
-      "latest_value": 86.64,
-      "latest_date": "2026-12-22",
-      "change_pct": 2.57,
+      "latest_value": 80.9,
+      "latest_date": "2026-12-29",
+      "change_pct": -1.84,
       "history": [
-        {
-          "date": "2026-07-06",
-          "value": 69.6
-        },
-        {
-          "date": "2026-07-07",
-          "value": 71.53
-        },
-        {
-          "date": "2026-07-08",
-          "value": 74.56
-        },
-        {
-          "date": "2026-07-09",
-          "value": 73.15
-        },
         {
           "date": "2026-07-10",
           "value": 72.45
@@ -489,6 +473,22 @@
         {
           "date": "2026-12-22",
           "value": 86.64
+        },
+        {
+          "date": "2026-12-23",
+          "value": 84.02
+        },
+        {
+          "date": "2026-12-24",
+          "value": 83.18
+        },
+        {
+          "date": "2026-12-28",
+          "value": 82.42
+        },
+        {
+          "date": "2026-12-29",
+          "value": 80.9
         }
       ]
     },
@@ -498,22 +498,10 @@
       "name": "Brent Crude Oil",
       "unit": "USD/barrel",
       "frequency": "daily",
-      "latest_value": 93.05,
-      "latest_date": "2026-12-22",
-      "change_pct": 1.13,
+      "latest_value": 88.09,
+      "latest_date": "2026-12-29",
+      "change_pct": -2.24,
       "history": [
-        {
-          "date": "2026-07-07",
-          "value": 71.78
-        },
-        {
-          "date": "2026-07-08",
-          "value": 76.5
-        },
-        {
-          "date": "2026-07-09",
-          "value": 74.46
-        },
         {
           "date": "2026-07-10",
           "value": 74.34
@@ -981,6 +969,18 @@
         {
           "date": "2026-12-22",
           "value": 93.05
+        },
+        {
+          "date": "2026-12-23",
+          "value": 90.23
+        },
+        {
+          "date": "2026-12-24",
+          "value": 90.11
+        },
+        {
+          "date": "2026-12-29",
+          "value": 88.09
         }
       ]
     },
@@ -990,26 +990,10 @@
       "name": "Henry Hub Natural Gas",
       "unit": "USD/MMBtu",
       "frequency": "daily",
-      "latest_value": 2.7,
-      "latest_date": "2026-12-22",
-      "change_pct": -9.7,
+      "latest_value": 2.62,
+      "latest_date": "2026-12-29",
+      "change_pct": -2.96,
       "history": [
-        {
-          "date": "2026-07-06",
-          "value": 3.29
-        },
-        {
-          "date": "2026-07-07",
-          "value": 3.13
-        },
-        {
-          "date": "2026-07-08",
-          "value": 3.13
-        },
-        {
-          "date": "2026-07-09",
-          "value": 3.17
-        },
         {
           "date": "2026-07-10",
           "value": 2.73
@@ -1473,6 +1457,22 @@
         {
           "date": "2026-12-22",
           "value": 2.7
+        },
+        {
+          "date": "2026-12-23",
+          "value": 3.0
+        },
+        {
+          "date": "2026-12-24",
+          "value": 2.99
+        },
+        {
+          "date": "2026-12-28",
+          "value": 2.7
+        },
+        {
+          "date": "2026-12-29",
+          "value": 2.62
         }
       ]
     },
@@ -1974,14 +1974,10 @@
       "name": "US Regular Gasoline (retail, avg)",
       "unit": "USD/gallon",
       "frequency": "weekly",
-      "latest_value": 3.324,
-      "latest_date": "2026-12-21",
-      "change_pct": -2.03,
+      "latest_value": 3.318,
+      "latest_date": "2026-12-28",
+      "change_pct": -0.18,
       "history": [
-        {
-          "date": "2024-09-09",
-          "value": 3.236
-        },
         {
           "date": "2024-09-16",
           "value": 3.18
@@ -2457,6 +2453,10 @@
         {
           "date": "2026-12-21",
           "value": 3.324
+        },
+        {
+          "date": "2026-12-28",
+          "value": 3.318
         }
       ]
     },
